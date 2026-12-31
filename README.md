@@ -30,3 +30,9 @@ The binary is mounted read-only into the Odysseus container at
 `/mnt/media/llm/odysseus/src`) and registered in the `mcp_servers` table
 (transport `stdio`). From inside the container the URL must be
 `http://host.docker.internal:7214`.
+
+## License
+
+The project is licensed under the MIT License; see [LICENSE](LICENSE).
+
+Third-party components and their licences are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
